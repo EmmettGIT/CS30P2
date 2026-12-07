@@ -1,5 +1,7 @@
 package Mastery;
 
+import java.util.ArrayList;
+
 public class Sorts {
 
 	/**
@@ -111,5 +113,11 @@ public class Sorts {
 			mergesort(items, mid + 1, end);
 			merge(items, start, mid, end);
 		}
+	}
+
+
+	public static void sortLast(ArrayList friends) {
+		// TODO Auto-generated method stub
+		
 	}
 }
